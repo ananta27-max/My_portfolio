@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Navbar from "./components/Navbar";
+import WorkSection from "./components/WorkSection";
+import ExperienceSection from "./components/ExperienceSection";
 
 export default function Home() {
   return (
@@ -43,6 +45,8 @@ export default function Home() {
 </div>
         </div>
       </section>
+      <WorkSection />
+      <ExperienceSection />
     </main>
   );
 }
