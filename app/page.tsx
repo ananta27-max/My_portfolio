@@ -2,6 +2,7 @@ import Image from "next/image";
 import Navbar from "./components/Navbar";
 import WorkSection from "./components/WorkSection";
 import ExperienceSection from "./components/ExperienceSection";
+import SkillsSection from "./components/SkillsSection";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center">
+        
         {/* Background Image with Overlay */}
         <div
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
@@ -26,8 +28,12 @@ export default function Home() {
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 md:mb-6">
               Hi, am Ananta Verma
             </h1>
+
             <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
-              am an Architect based out of Ahemdabad, India, with deep passion in Innovative modern design that connect folks with their roots with keeping in mind the client prefrences and design delivering projets that not just ispire but make an impact for the better good.
+              am an Architect based out of Ahemdabad, India, with deep passion in
+              Innovative modern design that connect folks with their roots with
+              keeping in mind the client prefrences and design delivering projets
+              that not just ispire but make an impact for the better good.
             </p>
           </div>
 
@@ -45,8 +51,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       <WorkSection />
       <ExperienceSection />
+      <SkillsSection />
     </main>
   );
 }

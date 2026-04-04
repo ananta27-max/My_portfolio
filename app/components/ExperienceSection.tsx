@@ -31,10 +31,10 @@ const experiences = [
 
 export default function ExperienceSection() {
   return (
-    <section id="experience" className="w-full py-16 md:py-24 bg-[#947763]">
+    <section id="experience" className="w-full py-16 md:py-24 bg-[#544439]">
       {/* Heading */}
       <h2 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-12 md:mb-20 text-center px-6">
-        Experience
+        Work Experience
       </h2>
 
       {/* Timeline wrapper */}
