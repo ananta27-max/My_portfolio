@@ -35,7 +35,7 @@ export default function Home() {
           <div className="flex justify-center md:justify-end">
             <div className="relative h-[400px] sm:h-[500px] md:h-[720px] w-full max-w-[400px] md:max-w-[500px]">
               <Image
-                src="/profile_1.png"
+                src="/profile.png"
                 alt="Ananta Verma"
                 fill
                 className="object-contain"
