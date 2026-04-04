@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import WorkSection from "./components/WorkSection";
 import ExperienceSection from "./components/ExperienceSection";
 import SkillsSection from "./components/SkillsSection";
+import TestimonialsSection from "./components/TestimonialsSection";
 
 export default function Home() {
   return (
@@ -55,6 +56,7 @@ export default function Home() {
       <WorkSection />
       <ExperienceSection />
       <SkillsSection />
+      <TestimonialsSection />
     </main>
   );
 }
