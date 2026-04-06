@@ -27,15 +27,18 @@ export default function Home() {
           
           {/* Left Side: Text */}
           <div className="flex flex-col mt-8 md:mt-0 max-w-[600px]">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 md:mb-6">
-              Hi, am Ananta Verma
+            <h1 className="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 md:mb-6">
+              <span className="block">
+                Shaping Designs
+                <br />
+                into Real Projects
+                <br />
+                that Deliver Results
+              </span>
             </h1>
 
-            <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed">
-              am an Architect based out of Ahemdabad, India, with deep passion in
-              Innovative modern design that connect folks with their roots with
-              keeping in mind the client prefrences and design delivering projets
-              that not just ispire but make an impact for the better good.
+            <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed mt-1">
+              Hi, am Ananta Verma an Architect based in Ahemdabas,India
             </p>
           </div>
 
