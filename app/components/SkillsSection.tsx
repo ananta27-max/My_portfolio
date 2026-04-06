@@ -20,6 +20,8 @@ const skills = [
   "sketchup.svg",
 ];
 
+const marqueeSkills = [...skills, ...skills];
+
 export default function SkillsSection() {
   return (
     <section
@@ -33,37 +35,20 @@ export default function SkillsSection() {
           Skills & Softwares
         </h2>
 
-        {/* Layout */}
-        <div className="flex flex-col items-center gap-6">
-
-          {/* Row 1 (10 items — unchanged) */}
-          <div className="grid grid-cols-10 gap-4 md:gap-6 place-items-center">
-            {skills.slice(0, 10).map((icon, index) => (
+        {/* Infinite scrolling logo belt */}
+        <div className="w-full overflow-hidden">
+          <div className="flex items-center gap-10 md:gap-16 w-max animate-scroll hover:[animation-play-state:paused]">
+            {marqueeSkills.map((icon, index) => (
               <Image
-                key={index}
+                key={`${icon}-${index}`}
                 src={`/SkillIcons/${icon}`}
                 alt={icon}
                 width={60}
                 height={60}
-                className="w-12 h-12 md:w-16 md:h-16 object-contain opacity-90 hover:opacity-100 hover:scale-110 transition duration-300 ease-in-out cursor-pointer"
+                className="w-12 h-12 md:w-16 md:h-16 object-contain opacity-90 hover:opacity-100 transition duration-300"
               />
             ))}
           </div>
-
-          {/* Row 2 (centered properly) */}
-          <div className="flex justify-center gap-4 md:gap-6">
-            {skills.slice(10).map((icon, index) => (
-              <Image
-                key={index}
-                src={`/SkillIcons/${icon}`}
-                alt={icon}
-                width={60}
-                height={60}
-                className="w-12 h-12 md:w-16 md:h-16 object-contain opacity-90 hover:opacity-100 hover:scale-110 transition duration-300 ease-in-out cursor-pointer"
-              />
-            ))}
-          </div>
-
         </div>
       </div>
     </section>

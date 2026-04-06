@@ -38,7 +38,7 @@ export default function Home() {
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg md:text-xl leading-relaxed mt-1">
-              Hi, am Ananta Verma an Architect based in Ahemdabas,India
+              Hi, am Ananta Verma an Architect based in Ahmedabad,India
             </p>
           </div>
 
