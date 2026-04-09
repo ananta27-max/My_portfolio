@@ -8,7 +8,7 @@ const testimonials = [
     rating: 5,
     text: "It's been great working with the team. They delivered high-quality results and handled complex requirements smoothly.",
     name: "Aarav Sharma",
-    role: "Product Manager",
+    role: "",
     image: "/person.png",
   },
   {
@@ -16,7 +16,7 @@ const testimonials = [
     rating: 5,
     text: "Exceptional attention to detail and creative problem-solving. The final deliverable exceeded all expectations.",
     name: "Riya Patel",
-    role: "Design Director",
+    role: "",
     image: "/person.png",
   },
   {
@@ -24,7 +24,7 @@ const testimonials = [
     rating: 5,
     text: "Professional, responsive, and highly skilled. A pleasure to collaborate with on this challenging project.",
     name: "Karan Mehta",
-    role: "CEO",
+    role: "",
     image: "/person.png",
   },
   {
@@ -32,7 +32,7 @@ const testimonials = [
     rating: 5,
     text: "Amazing work! The team demonstrated deep expertise and commitment to delivering excellence every step of the way.",
     name: "Neha Singh",
-    role: "Founder",
+    role: "",
     image: "/person.png",
   },
   {
@@ -40,7 +40,7 @@ const testimonials = [
     rating: 5,
     text: "Outstanding quality and fast turnaround. The communication was transparent and the results were phenomenal.",
     name: "Arjun Kumar",
-    role: "Creative Lead",
+    role: "",
     image: "/person.png",
   },
   {
@@ -48,7 +48,7 @@ const testimonials = [
     rating: 5,
     text: "Collaborated seamlessly with the team on multiple projects. Highly recommended for any ambitious endeavor.",
     name: "Priya Verma",
-    role: "Project Manager",
+    role: "",
     image: "/person.png",
   },
 ];
