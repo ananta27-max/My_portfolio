@@ -2,6 +2,7 @@ const experiences = [
   {
     id: 1,
     title: "Kutch RSP – Measured Drawings & Vernacular Study ",
+    dateRange: "Jan 2024 – Feb 2024",
     description: [
       "Conducted measured drawings of traditional Kutch architecture, capturing spatial and construction details.",
       "Explored climate-responsive design strategies embedded in vernacular planning.",
@@ -14,6 +15,7 @@ const experiences = [
   {
     id: 2,
     title: "Auroville RSP – Earth & Bamboo Construction",
+    dateRange: "Dec 2024 – Jan 2025",
     description: [
       "Gained hands-on experience in mud construction, including brick arch techniques.",
       "Explored bamboo as a sustainable and versatile building material.",
@@ -26,6 +28,7 @@ const experiences = [
   {
     id: 3,
     title: "Ahmedabad Stepwell RSP – Adaptive Design Intervention",
+    dateRange: "Jun 2025 – Jul 2025",
     description: [
       "Documented and analyzed Jethabhai ni Vav through spatial study.",
       "Proposed an adaptive reuse intervention for a public waiting space.",
@@ -38,6 +41,7 @@ const experiences = [
   {
     id: 4,
     title: "Jaspur Village RSP – Community Design & Execution",
+    dateRange: "Dec 2025 – Jan 2026",
     description: ["Conducted on-site research and hands-on training in mud and bamboo construction.",
                   "Designed and built a play area and seating space for a local school.",
                   "Applied low-cost, sustainable materials in real-world construction.",
@@ -84,6 +88,10 @@ export default function ExperienceSection() {
                 <h3 className="text-xl font-bold text-white mb-2 text-left">
                   {exp.title}
                 </h3>
+                <div className="flex items-center gap-2 mt-2 mb-4 text-white/70 text-sm md:text-base tracking-wide">
+                  <span>📅</span>
+                  <span>{exp.dateRange}</span>
+                </div>
                 {Array.isArray(exp.description) ? (
                   <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
                     {exp.description.map((point, idx) => (
@@ -110,6 +118,10 @@ export default function ExperienceSection() {
                       <h3 className="text-2xl font-bold text-white mb-3">
                         {exp.title}
                       </h3>
+                      <div className="flex items-center gap-2 mt-2 mb-4 text-white/70 text-sm md:text-base tracking-wide">
+                        <span>📅</span>
+                        <span>{exp.dateRange}</span>
+                      </div>
                       {Array.isArray(exp.description) ? (
                         <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
                           {exp.description.map((point, idx) => (
@@ -136,6 +148,10 @@ export default function ExperienceSection() {
                       <h3 className="text-2xl font-bold text-white mb-3 text-left">
                         {exp.title}
                       </h3>
+                      <div className="flex items-center gap-2 mt-2 mb-4 text-white/70 text-sm md:text-base tracking-wide">
+                        <span>📅</span>
+                        <span>{exp.dateRange}</span>
+                      </div>
                       {Array.isArray(exp.description) ? (
                         <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
                           {exp.description.map((point, idx) => (
