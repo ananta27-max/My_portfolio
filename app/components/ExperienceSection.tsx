@@ -1,30 +1,49 @@
 const experiences = [
   {
     id: 1,
-    title: "Experience 1",
-    description: "it was great to be here with team",
-    image: "/demo_pic.jpg",
+    title: "Kutch RSP – Measured Drawings & Vernacular Study ",
+    description: [
+      "Conducted measured drawings of traditional Kutch architecture, capturing spatial and construction details.",
+      "Explored climate-responsive design strategies embedded in vernacular planning.",
+      "Studied local materials and construction techniques rooted in regional context.",
+      "Documented culturally driven spatial organization and everyday living patterns."
+    ],
+    image: "/exp-pics/kutch.png",
     imageOnLeft: true,
   },
   {
     id: 2,
-    title: "Experience 2",
-    description: "it was great to be here with team",
-    image: "/demo_pic.jpg",
+    title: "Auroville RSP – Earth & Bamboo Construction",
+    description: [
+      "Gained hands-on experience in mud construction, including brick arch techniques.",
+      "Explored bamboo as a sustainable and versatile building material.",
+      "Studied South Indian and French colonial architecture in Pondicherry.",
+      "Understood material-driven design through practical, on-site learning."
+    ],
+    image: "/exp-pics/Auro.png",
     imageOnLeft: false,
   },
   {
     id: 3,
-    title: "Experience 3",
-    description: "it was great to be here with team",
-    image: "/demo_pic.jpg",
+    title: "Ahmedabad Stepwell RSP – Adaptive Design Intervention",
+    description: [
+      "Documented and analyzed Jethabhai ni Vav through spatial study.",
+      "Proposed an adaptive reuse intervention for a public waiting space.",
+      "Integrated AI-assisted tools in the design development process.",
+      "Reimagined the stepwell as an active, socially engaging space."
+    ],
+    image: "/exp-pics/stepwell.png",
     imageOnLeft: true,
   },
   {
     id: 4,
-    title: "Experience 4",
-    description: "it was great to be here with team",
-    image: "/demo_pic.jpg",
+    title: "Jaspur Village RSP – Community Design & Execution",
+    description: ["Conducted on-site research and hands-on training in mud and bamboo construction.",
+                  "Designed and built a play area and seating space for a local school.",
+                  "Applied low-cost, sustainable materials in real-world construction.",
+                  "Emphasized participatory, community-driven design and execution."
+                ],
+    image: "/exp-pics/jaspur.png",
     imageOnLeft: false,
   },
 ];
@@ -62,10 +81,18 @@ export default function ExperienceSection() {
                   alt={exp.title}
                   className="w-full h-[200px] sm:h-[240px] object-cover rounded-xl mb-4"
                 />
-                <h3 className="text-xl font-bold text-white mb-2">
+                <h3 className="text-xl font-bold text-white mb-2 text-left">
                   {exp.title}
                 </h3>
-                <p className="text-white/80 text-base">{exp.description}</p>
+                {Array.isArray(exp.description) ? (
+                  <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
+                    {exp.description.map((point, idx) => (
+                      <li key={idx}>{point}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="text-white/80 text-base">{exp.description}</p>
+                )}
               </div>
 
               {/* Desktop Layout: alternating left/right */}
@@ -79,11 +106,19 @@ export default function ExperienceSection() {
                       className="w-full max-w-[400px] h-[280px] object-cover rounded-xl ml-auto"
                     />
                   ) : (
-                    <div className="text-right">
+                    <div className="text-left">
                       <h3 className="text-2xl font-bold text-white mb-3">
                         {exp.title}
                       </h3>
-                      <p className="text-white/80 text-lg">{exp.description}</p>
+                      {Array.isArray(exp.description) ? (
+                        <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
+                          {exp.description.map((point, idx) => (
+                            <li key={idx}>{point}</li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="text-white/80 text-lg">{exp.description}</p>
+                      )}
                     </div>
                   )}
                 </div>
@@ -98,10 +133,18 @@ export default function ExperienceSection() {
                     />
                   ) : (
                     <div className="text-left">
-                      <h3 className="text-2xl font-bold text-white mb-3">
+                      <h3 className="text-2xl font-bold text-white mb-3 text-left">
                         {exp.title}
                       </h3>
-                      <p className="text-white/80 text-lg">{exp.description}</p>
+                      {Array.isArray(exp.description) ? (
+                        <ul className="mt-4 space-y-3 text-left text-white/90 text-[15px] md:text-base font-medium leading-relaxed list-disc pl-5 marker:text-white/70">
+                          {exp.description.map((point, idx) => (
+                            <li key={idx}>{point}</li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="text-white/80 text-lg">{exp.description}</p>
+                      )}
                     </div>
                   )}
                 </div>
