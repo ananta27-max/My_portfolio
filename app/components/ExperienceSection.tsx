@@ -31,7 +31,10 @@ const experiences = [
 
 export default function ExperienceSection() {
   return (
-    <section id="experience" className="w-full py-16 md:py-24 bg-gradient-to-b from-[#947763] via-[#7a6252] to-[#544439]">
+    <section
+      id="experience"
+      className="relative z-10 w-full bg-[#947763] pt-24 md:pt-32 pb-16 md:pb-24"
+    >
       {/* Heading */}
       <h2 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-12 md:mb-20 text-center px-6">
         Work Experience
