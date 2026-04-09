@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ananta Verma | Architect Portfolio",
   description: "Portfolio of Ananta Verma — an Architect based out of Ahmedabad, India, specializing in innovative modern design.",
+  icons: {
+    icon: "/Web_Logo.webp",
+    shortcut: "/Web_Logo.webp",
+    apple: "/Web_Logo.webp",
+  },
 };
 
 export default function RootLayout({
