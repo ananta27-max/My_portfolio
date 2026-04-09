@@ -25,11 +25,11 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="w-full py-24 bg-[#947763] text-white">
+    <section id="contact" className="w-full py-24 bg-gradient-to-b from-[#544439] via-[#7a6252] to-[#947763] text-white">
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
         <h1 className="text-4xl md:text-5xl font-bold text-center mb-16">
-          Get In Touch - Let's Connect
+          Get In Touch - Let&apos;s Connect
         </h1>
 
         {/* 2-Column Layout */}

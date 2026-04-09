@@ -26,7 +26,7 @@ export default function SkillsSection() {
   return (
     <section
       id="skills"
-      className="w-full py-24 bg-[#947763] text-white"
+      className="w-full py-24 bg-gradient-to-b from-[#544439] via-[#6b5648] to-[#947763] text-white"
     >
       <div className="max-w-7xl mx-auto px-6">
 

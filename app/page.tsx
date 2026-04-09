@@ -20,6 +20,7 @@ export default function Home() {
           style={{ backgroundImage: "url('/background_img.png')" }}
         >
           <div className="absolute inset-0 bg-black/60"></div>
+          <div className="absolute inset-x-0 bottom-0 h-40 md:h-56 bg-gradient-to-b from-transparent to-[#5f4b3f]"></div>
         </div>
 
         {/* Content */}

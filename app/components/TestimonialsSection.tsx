@@ -57,7 +57,7 @@ export default function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="w-full py-24 bg-[#544439] text-white"
+      className="w-full py-24 bg-gradient-to-b from-[#947763] via-[#765e4f] to-[#544439] text-white"
     >
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}

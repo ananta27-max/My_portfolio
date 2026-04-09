@@ -1,6 +1,6 @@
 export default function WorkSection() {
   return (
-    <section id="work" className="w-full min-h-screen md:h-screen flex flex-col justify-center overflow-hidden bg-[#947763] py-12 md:py-16">
+    <section id="work" className="w-full min-h-screen md:h-screen flex flex-col justify-center overflow-hidden bg-gradient-to-b from-[#5f4b3f] via-[#7a6252] to-[#947763] py-12 md:py-16">
       <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 h-full flex flex-col">
         <h2 className="text-white text-3xl sm:text-4xl md:text-5xl font-semibold mb-4 md:mb-6">
           Selected Work
