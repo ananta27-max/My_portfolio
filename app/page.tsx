@@ -63,7 +63,7 @@ export default function Home() {
       <ExperienceSection />
       <SkillsSection />
       <TestimonialsSection />
-      <ContactSection />
+      {/* <ContactSection /> */}
       <Footer />
     </main>
   );
